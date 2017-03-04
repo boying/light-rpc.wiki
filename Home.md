@@ -1,5 +1,9 @@
 Welcome to the light-rpc wiki!
 
+## 已知问题
+
+* 采用apache HttpClient，client第一次发送请求，由于需要建立连接，会比较慢，影响了soa调用的时间。
+
 ## Big Feature Todo
 
 1. 添加日志

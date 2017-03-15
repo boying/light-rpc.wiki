@@ -15,4 +15,3 @@ Welcome to the light-rpc wiki!
 
 java基本数据类型与类的区别？
 
-HttpServerAggregator存在的意义，为什么不用自带的HttpObjectAggregator？

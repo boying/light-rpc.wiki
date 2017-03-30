@@ -10,7 +10,7 @@ Welcome to the light-rpc wiki!
 2. 重构代码 done
 3. 异步方法 done
 4. 支持pg序列化
-
+5. 异常处理
 ## Q
 
 java基本数据类型与类的区别？
